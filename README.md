@@ -14,7 +14,7 @@ Prebuilt binaries and WebAssembly modules for **LogicDistillery**. It distills t
 
 The same questions are available to AI agents through MCP.
 
-It reads C#, Java, Python, TypeScript/TSX and SQL Server T-SQL.
+It reads C#, Java, Python, TypeScript/TSX, JavaScript/JSX (including `.mjs` and `.cjs`) and SQL Server T-SQL.
 
 This repository holds releases only. Download them from **[Releases](../../releases)**, then follow [Install](#install) for your operating system.
 
