@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logic-distillery-dark.svg">
+    <img src="assets/logic-distillery.svg" alt="LogicDistillery logo: a copper pot still whose tubing coils down into a single drop" width="128" height="128">
+  </picture>
+</p>
+
 # LogicDistillery releases
 
 Prebuilt binaries and WebAssembly modules for **LogicDistillery**. It distills the business logic in source code into readable pseudocode, deterministically and without AI: rules, conditions, calls across files, SQL Server procedures, constraints and keys, and SQL sent from application code. It then answers questions about that logic:
